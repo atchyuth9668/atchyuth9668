@@ -23,9 +23,12 @@ I combine hands-on electronics engineering, hardware diagnostics, robotics proto
 
 ## Selected public software repositories
 
-- [Employee Management](https://github.com/atchyuth9668/Employee-Management) — workforce management application.
-- [AI Newsletter Studio](https://github.com/atchyuth9668/AI-Newsletter-Studio) — AI-assisted newsletter application.
-- [AI Stock Market Agent](https://github.com/atchyuth9668/AI-Stock-Market-Agent) — stock-market research automation project.
+- [AI Newsletter Studio](https://github.com/atchyuth9668/AI-Newsletter-Studio) — Next.js, Supabase and OpenAI application with role-scoped workspaces, private media storage, versioning and print/image export.
+- [AI Stock Market Agent](https://github.com/atchyuth9668/AI-Stock-Market-Agent) — Python and Streamlit research dashboard integrating market data, technical indicators and Gemini-generated reports.
+
+## Engineering portfolio documentation
+
+[Project case studies and validation plans](engineering-portfolio.md) — embedded systems, robotics and IoT design summaries. These are documentation, not published firmware or verified test results.
 
 ## Hands-on engineering projects
 
